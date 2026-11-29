@@ -368,7 +368,8 @@ Increase promotional activities in cities where codex has lower brand awareness 
 
 ## Food & Beverage - Brand Level Analysis
 
-<img width="1126" height="636" alt="image" src="https://github.com/user-attachments/assets/be1e6adf-d937-474b-8fea-96b44105f692" />
+<img width="1132" height="731" alt="image" src="https://github.com/user-attachments/assets/163214fc-a6eb-4cd2-bfdb-bdbdeec8cc42" />
+
 
 Collaborate with regional influencers and popular personalities to connect with local audiences.
 
