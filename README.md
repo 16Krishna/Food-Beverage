@@ -300,4 +300,68 @@ Key analysis areas:
 - Marketing channel reach versus CodeX consumers.
 - Factors influencing purchase decisions.
 
-### Page 3
+### 8. Strategic Recommendations for codex
+
+Based on the survey analysis, the following recommendations are proposed to strengthen codex's position in the Indian market.
+
+1. Product Improvement – Focus on Healthier Ingredients and Taste
+
+Reduce sugar content to address consumer concerns about excessive sweetness.
+
+Introduce more natural ingredients and healthier alternatives.
+
+Improve taste and flavour options based on consumer preferences.
+
+Introduce refreshing seasonal flavours, especially during summer.
+
+Expected Business Impact: A healthier product with improved taste can attract health-conscious consumers, fitness enthusiasts and new customers.
+
+2. Competitive Pricing Strategy – Target ₹120–₹150
+
+Position the product within the ₹120–₹150 price range initially.
+
+Maintain an attractive price point to encourage first-time purchases.
+
+Introduce introductory offers, combo packs and limited-period discounts.
+
+Evaluate customer response before making major pricing changes.
+
+Expected Business Impact: Competitive pricing can encourage trial purchases and help codex compete with established brands.
+
+3. Strengthen Distribution and Product Availability
+
+Increase product availability in supermarkets and local retail stores.
+
+Explore partnerships with gyms, fitness centres and sports facilities.
+
+Make the product accessible to everyday consumers, not just fitness enthusiasts.
+
+Expand online sales through e-commerce platforms and social media channels.
+
+Expected Business Impact: Wider distribution improves product accessibility and creates more opportunities for customer acquisition.
+
+4. Targeted Marketing and Brand Ambassador Strategy
+
+Focus marketing campaigns on young adults, sports enthusiasts and fitness-conscious consumers.
+
+Collaborate with athletes, fitness influencers and personalities from the sports industry.
+
+Consider actors with a strong fitness-oriented public image as brand ambassadors.
+
+Run summer campaigns promoting refreshing flavours, introductory discounts and combo offers.
+
+Use television commercials and social media campaigns to improve brand awareness.
+
+Expected Business Impact: Relevant brand ambassadors and targeted campaigns can improve brand visibility, trust and customer engagement.
+
+5. Geographic Expansion – Strengthen Presence in Emerging Markets
+
+Prioritise expansion in cities such as Lucknow, Jaipur and Delhi.
+
+Increase promotional activities in cities where codex has lower brand awareness or consumer penetration.
+
+Collaborate with regional influencers and popular personalities to connect with local audiences.
+
+Strengthen retail partnerships and television advertising in these markets.
+
+Expected Business Impact: A city-focused expansion strategy can improve regional brand awareness and help codex capture new customers.
