@@ -360,6 +360,16 @@ Prioritise expansion in cities such as Lucknow, Jaipur and Delhi.
 
 Increase promotional activities in cities where codex has lower brand awareness or consumer penetration.
 
+### 9. Screenshots
+
+## Food & Beverage - Market Level Analysis
+
+<img width="1325" height="791" alt="image" src="https://github.com/user-attachments/assets/fcaff108-c8fb-4f98-a68e-9f2b3df43249" />
+
+## Food & Beverage - Brand Level Analysis
+
+<img width="1126" height="636" alt="image" src="https://github.com/user-attachments/assets/be1e6adf-d937-474b-8fea-96b44105f692" />
+
 Collaborate with regional influencers and popular personalities to connect with local audiences.
 
 Strengthen retail partnerships and television advertising in these markets.
